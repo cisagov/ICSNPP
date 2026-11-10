@@ -62,3 +62,11 @@
 	path = c1222
 	url = https://github.com/cisagov/icsnpp-c1222.git
 	branch = main
+[submodule "iccp"]
+	path = iccp
+	url = https://github.com/idaholab/icsnpp-iccp
+	branch = main
+[submodule "mpls"]
+	path = mpls
+	url = https://github.com/idaholab/icsnpp-mpls
+	branch = main
